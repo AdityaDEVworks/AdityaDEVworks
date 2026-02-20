@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Aditya 👋
 
-<!--
-**AdityaDEVworks/AdityaDEVworks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student  
+📍 First Year  
+💻 Learning C++, Git & Problem Solving  
+🚀 Future Software Engineer  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔥 Currently Working On
+- Learning C++ basics
+- Building beginner programs
+- Improving problem solving skills
+
+## 🛠 Skills (Beginner Level)
+- C++
+- Git & GitHub
+- Basic Programming Concepts
+
+---
+
+✨ This profile will be updated regularly as I grow.
