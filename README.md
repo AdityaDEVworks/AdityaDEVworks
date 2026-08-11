@@ -14,6 +14,7 @@
 
 ## 🛠 Skills (Beginner Level)
 - C++
+- JAVA
 - Git & GitHub
 - Basic Programming Concepts
 
